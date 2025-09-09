@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Maria  
 
-<!--
-**mariagoncalvesap/mariagoncalvesap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de *Análise e Desenvolvimento de Sistemas*  
+💻 Focada em desenvolvimento *backend (Java, SQL, Spring Boot)*  
+📊 Interesse em atuar no setor *bancário e fintechs*  
+🚀 Atualmente aprendendo *Design Profissional *  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 O que estou estudando
+- Desenvolvimento de Carreira e Imagem Profissional
+- Etica, Cidadania Digital e Direitos
+- Planejamento de Carreira e Aprendizado Contínuo
+- Desenvolvimento de Carreira e Imagem Profissional 
+
+---
+
+## 📌 Projetos
+-   https://github.com/mariagoncalvesap/projeto_impacto_social/blob/ba4d0a27025affa7ba1776d9ea3f5fcd671d555e/projeto_impacto_social.pdf
+
+## 📫 Como me encontrar
+[Linkedin] https://www.linkedin.com/in/maria-gon%C3%A7alves-a5bb83379/
+
